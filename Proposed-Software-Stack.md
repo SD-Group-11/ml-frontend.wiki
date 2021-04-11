@@ -8,4 +8,4 @@
     *   The Django REST API for creating RESTful APIs to connect the data back-end and front-end frameworks.
     *   The javascript framework Vue.js for the front-end framework and GUI development.
 
-*Additionally the TensorFlow and sklearn can be used to implement the machine learning models
+*Additionally the TensorFlow and sklearn libraries can be used to implement the machine learning models
