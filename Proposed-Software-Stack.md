@@ -1,5 +1,3 @@
-Proposed Software Stack
-
 *   Languages
     *   Python
     *   Javascript
