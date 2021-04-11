@@ -1,4 +1,4 @@
-# My menu
+# Wiki Menu
 * [Home][home]
 * [What is a Spike?][what is a spike?]
 * [Deciding on a Python framework][deciding on a python framework]
