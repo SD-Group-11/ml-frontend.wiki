@@ -2,8 +2,8 @@
 | --- | --- |
 | Initiating Actor | User |
 | Triggering Event | User desires to create an account on the platform |
-| Preconditions | -The user must have access to an internet connection-The user must have access to the platform |
-| Postconditions | -The user&#39;s details will be stores in the database-The user will be able to login with these credentials. |
+| Preconditions | -The user must have access to an internet connection  <br/> -The user must have access to the platform |
+| Postconditions | -The user&#39;s details will be stores in the database <br/>-The user will be able to login with these credentials. |
 
 Brief Description
 
@@ -33,8 +33,8 @@ Use Case Diagram:
 | --- | --- |
 | Initiating Actor | User |
 | Triggering Event | User desires to log into platform |
-| Preconditions | -The user must have access to an internet connection-The user must have access to the platform |
-| Postconditions | -The user&#39;s will be redirected to the landing page-The user will be able to use the platforms services |
+| Preconditions | -The user must have access to an internet connection<br/>-The user must have access to the platform |
+| Postconditions | -The user&#39;s will be redirected to the landing page<br/>-The user will be able to use the platforms services |
 
 Brief Description
 
