@@ -112,7 +112,7 @@ Thus we move our discussion to the web platform, which along with being able to 
 
 A Python web framework is a package of generic and commonly used Python web development functionalities and patterns that makes it faster, and easier, for developers to build Python-based web applications or services that are reliable, and can be easily scaled and maintained. The framework provides a developer with a layer of abstraction away from low-level web-dev details making it easier to add complex functionality that would be difficult or time-consuming to implement from scratch. Frameworks that focus on the app’s user interface are referred to as being “front-end”, while those that deal with everything happening behind-the-scenes are referred to as being “back-end”. Frameworks that can accomplish both of these tasks and attempt to supply components for each layer in the stack, are referred to as “full-stack”. These are comparable to a one-stop shop for web development.
 
-There are a number of web frameworks for Python such as Django, Flask, CherryPy, Pyramid, Grok, TurboGears, and Web2Py. The two that we will consider for the to-be-developed application are the most popular web frameworks for Python, Django and Flask.
+There are a number of web frameworks for Python such as Django, Flask, CherryPy, Pyramid, Grok, TurboGears, and Web2Py. The two that we will consider for the to-be-developed application are the most popular web frameworks for Python, **Django** and **Flask**.
 
 
 ### Django
