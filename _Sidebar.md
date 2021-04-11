@@ -1,7 +1,7 @@
 # Wiki Menu
 * [Wiki Home Page][home]
 * [Product Requirements][product requirements]
-* [Proposed Development Timeline][proposed development timeline]
+* [Proposed Software Development Timeline][proposed software development timeline]
 * [Proposed Software Stack][proposed software stack]
 * [Sprint 1: What is a Spike?][what is a spike?]
 * [Sprint 1: Deciding on a Python framework][sprint 1 deciding on a python framework]
@@ -10,7 +10,7 @@
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki/home
 [product requirements]: https://github.com/SD-Group-11/ml-frontend/wiki/Product-Requirements
-[proposed development timeline]: https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Development-Timeline
+[proposed software development timeline]: https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Development-Timeline
 [proposed software stack]:  https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Stack
 [what is a spike?]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-What-is-a-Spike%3F
 [sprint 1 deciding on a python framework]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-Deciding-on-a-Python-framework
