@@ -216,5 +216,4 @@ The steeper learning curve of Django may cause a bottleneck during early develop
     *   [https://wiki.python.org/moin/WebFrameworks](https://wiki.python.org/moin/WebFrameworks)
     *   [https://www.fullstackpython.com/web-frameworks.html](https://www.fullstackpython.com/web-frameworks.html)
     *   [https://hackr.io/blog/python-frameworks](https://hackr.io/blog/python-frameworks)
-    *   
 ***
