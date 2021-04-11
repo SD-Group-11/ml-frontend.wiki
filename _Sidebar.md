@@ -1,5 +1,5 @@
 # Wiki Menu
-* [Machine Learning Front-End Framework Wiki Home Page][home]
+* [Wiki Home Page][home]
 * [Sprint 1: What is a Spike?][what is a spike?]
 * [Sprint 1: Deciding on a Python framework][sprint 1 deciding on a python framework]
 * [Sprint 1: Use-case diagrams][sprint 1 use-case diagrams]
