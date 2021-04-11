@@ -90,7 +90,7 @@ Eel is a little Python library for making simple Electron-like offline HTML/JS G
 
 If you can build a website, you can build a desktop app. Electron is a framework for creating native applications with web technologies like JavaScript, HTML, and CSS. It takes care of the hard parts so you can focus on the core of your application.
 
-Electron is used in popular applications such as **Visual Studio Code** and** Discord** and more. 
+Electron is used in popular applications such as Visual Studio Code and Discord and more. 
 
 Electron has the advantage of not needing a browser to be installed on the device in order to run.
 
