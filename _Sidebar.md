@@ -8,7 +8,7 @@
 * [Sprint 1: Use-case diagrams][sprint 1 use-case diagrams]
 
 
-[home]: https://github.com/SD-Group-11/ml-frontend/wiki/Machine-Learning-Front-End-Framework-Wiki-Home-Page
+[home]: https://github.com/SD-Group-11/ml-frontend/wiki
 [product requirements]: https://github.com/SD-Group-11/ml-frontend/wiki/Product-Requirements
 [proposed software development timeline]: https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Development-Timeline
 [proposed software stack]:  https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Stack
