@@ -7,11 +7,8 @@
 **Bayes**' **theorem** thus gives the probability of an event based on new information that is, or may be related, to that event. The **formula** can also be used to see how the probability of an event occurring is affected by hypothetical new information, supposing the new information will turn out to be true.
 
 
+**P(c|x)=(P(x|c)P(c))/P(x)**
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
 
 
 Above,
