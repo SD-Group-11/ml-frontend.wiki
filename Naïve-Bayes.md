@@ -1,5 +1,3 @@
-# Naïve Bayes
-
 **Naïve Bayes** is a simple **learning** algorithm that utilizes **Bayes** rule together with a strong assumption that the attributes are conditionally independent, given the class.
 
 **Bayes Rule** : 
@@ -17,7 +15,7 @@ Above,
 
 **P(c)** is the **prior probability of class.**
 
-**P(x|c)** is the **likelihood **which is the probability of predictor given class.
+**P(x|c)** is the **likelihood** which is the probability of predictor given class.
 
 **P(x)** is the **prior probability of predictor.**
 
