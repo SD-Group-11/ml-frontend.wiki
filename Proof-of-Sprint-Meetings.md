@@ -20,7 +20,6 @@ Conversion notes:
 
 
 
-**Login & Registration**
 
 <span style="text-decoration:underline;">Zahraa daily scrum - sprint 1</span>
 
