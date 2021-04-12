@@ -17,4 +17,4 @@
 [what is a spike?]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-What-is-a-Spike%3F
 [sprint 1 deciding on a python framework]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-Deciding-on-a-Python-framework
 [sprint 1 use-case diagrams]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-Use-Case-Diagrams
-[sprint 1: back-end research]: https://github.com/SD-Group-11/ml-frontend.wiki.git
+[sprint 1: back-end research]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1:-Back-end-Research
