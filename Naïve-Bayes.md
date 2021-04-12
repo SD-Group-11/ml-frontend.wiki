@@ -5,7 +5,7 @@
 **Bayes**' **theorem** thus gives the probability of an event based on new information that is, or may be related, to that event. The **formula** can also be used to see how the probability of an event occurring is affected by hypothetical new information, supposing the new information will turn out to be true.
 
 
-**P(c|x)=(P(x|c)P(c))/P(x)**
+**P(c|x) = ( P(x|c)P(c) )/ P(x)**
 
 
 
