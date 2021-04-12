@@ -602,3 +602,20 @@ Nothing much
 What’s going to be done?
 
 Submitting our tasks
+
+Michael:<br/>
+Friday, 2nd April 2021
+Since the client suggested the software be a desktop application, Talion and I being responsible for researching frameworks we will use, I looked into python desktop frameworks that could potentially be used for creating the frontend such as PyQt, Tkinter, Kivy and more, it was difficult to make full comparisons between frameworks and how they might relate to our desired application. The next step would be to find which would be most ideal, if applicable.
+
+Monday, 5th April 2021
+Upon more research, the most viable frameworks for creating python GUIs relevant to our machine learning application would be PyQt and Tkinter, however, we decided against creating the frontend using python since it is limited in creating beautiful, modern frontend GUIs. It was challenging to try to find ways to make it possible to use python alone for the full stack. Next I will look into ways to integrate python with another language for GUIs.
+
+Tuesday, 6th April 2021
+Since the suggested platform was for a desktop application, I looked into frameworks that could be used to integrate python as the backend with another language that could be used for the frontend, specifically for desktop applications. The main frameworks considered were Eel and Electron, which allow the integration for a desktop application, rendered in the browser and designed using HTML, CSS and Javascript. The impediments were to understand how Eel could be used since its documentation is limited and not as popular compared to Electron. Electron seemed to be the better option.
+
+Wednesday, 7th April 2021
+We decided to look into python web frameworks since creating a web application instead of a desktop application is more viable, these included django, Flask, CherryPy, Pyramid, Grok, TurboGears and Web2Py. The obstacles faced were trying to learn how web frameworks work and how they can be used and understanding the terminology. On thursday I continued to do research into it.
+Thursday, 8th April 2021
+Yesterday I got a better understanding of Django , I had no impediments.Today I will do a comparison between Django and Flask web frameworks.
+Friday, 9th April 2021
+Yesterday I found that Django will be better suited for the application than Flask since it is faster to release features once you’ve gained an understanding of the implementation and also due to its versatility and scalability.  I struggled to find clear, concise comparisons between the two for the roles they would play within the application. Today I will investigate REST APIs and Django’s REST API and understand how it can be implemented.
