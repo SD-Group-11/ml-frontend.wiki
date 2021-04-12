@@ -596,6 +596,8 @@ Yesterday I got a better understanding of Django , I had no impediments.Today I 
 Friday, 9th April 2021
 Yesterday I found that Django will be better suited for the application than Flask since it is faster to release features once you’ve gained an understanding of the implementation and also due to its versatility and scalability.  I struggled to find clear, concise comparisons between the two for the roles they would play within the application. Today I will investigate REST APIs and Django’s REST API and understand how it can be implemented.
 
+Meeting Minutes
+
 Introduction
 The following is the minutes recorded of the meetings conducted during the first sprint of members with the following roles
 Product Owner - Mr. Jiahao Huo
