@@ -1,27 +1,3 @@
-<!-----
-NEW: Check the "Suppress top comment" option to remove this info from the output.
-
-Conversion time: 1.449 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β29
-* Mon Apr 12 2021 05:59:14 GMT-0700 (PDT)
-* Source doc: Sprint Daily Reviews
------>
-
-
-
-
-<span style="text-decoration:underline;">Zahraa daily scrum - sprint 1</span>
 
 02/04/2021
 
