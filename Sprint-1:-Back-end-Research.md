@@ -114,7 +114,7 @@ PostgreSQL:
 
 <span style="text-decoration:underline;">Django</span>
 
-A full stack web framework that basically allows for python to run on the backend, and the framework then being able to run HTML, CSS and JS on the frontend. Several other modules such as the django rest framework would need to be used on top of it to gain full functionality of a modern web app. This would be the most ideal option if we were to be building all of our models in python, and would want to keep the language consistent throughout the project.
+A full stack web framework that basically allows for python to run on the backend, and the framework then being able to run HTML, CSS and JS on the frontend. Several other modules such as the django rest framework would need to be used on top of it to gain full functionality of a modern web app. This would be the most ideal option if we were to be building all of our models in python, and would want to keep the language consistent throughout the project. Django supports both PostgreSQL as well as MySQL, so this makes it perfect for our use and an informed decision between the two will be make further on.
 
 ~~<span style="text-decoration:underline;">Node.js</span>~~
 
