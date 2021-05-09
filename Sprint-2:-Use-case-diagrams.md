@@ -24,7 +24,7 @@ Exceptions:
 
 Use Case Diagram:
 
-![Untitled Diagram](https://user-images.githubusercontent.com/69576388/114317343-edb3ec00-9b07-11eb-9bf7-4b12006460e4.png)
+![use-case diagram(Registration)](https://user-images.githubusercontent.com/70220746/117577250-554e5e80-b0e9-11eb-845e-6690f1e98a26.png)
 
 ***
 
