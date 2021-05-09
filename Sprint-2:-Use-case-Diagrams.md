@@ -57,3 +57,8 @@ Exceptions:
 2. The system is offline
 
 Use-Case Diagram:
+
+
+
+
+![use-case diagram(landing page)(2)](https://user-images.githubusercontent.com/70220746/117576029-88422380-b0e4-11eb-8360-e6c5f7267417.png)
