@@ -1,0 +1,22 @@
+# Introduction
+Following are the high level architectural descriptions including the Logical view, Development view, Process view, Physical view and Use case diagrams for the user authentication system within the Machine Learning Front-End Framework application, developed by team IllegalSkillsException.
+
+# Logical View- State diagram
+As a user opens the application website, he/she will be directed to the login page and will not be signed in. If the user has not previously created an account then he/she may proceed to submit valid registration credentials in order to create  a new account and sign in. If the user already has an existing account, he/she may sign in by entering authenticated login credentials for an existing account. Invalid or unauthenticated credentials will not permit access to any user’s account details until the user has been authenticated.
+
+![](https://i.postimg.cc/PrsW-Cbvq/logical.png)
+
+# Development View- Component diagram
+The following component diagram is used to show the relationships between the different components within the system. The User application provides an interface for the client client browser, the user application receives user data from the user database and uses the model trainer api for training the user dataset which in turn uses the machine learning models. 
+
+![](https://i.postimg.cc/7PT1Pt6c/component.png)
+
+# Process View- Activity diagram
+Once a user opens the web applications he/she will be moved to the login page, if the user enters valid existing user credentials he/she will enter the home page. Otherwise, if the user would like to register to the application, he/she can enter valid registration credentials to create a new account and once the user is created in the database, he/she will be signed in and moved to the home page.
+
+![](https://i.postimg.cc/Fzc0Pz8m/activity.png)
+
+# Physical View- Deployment diagram
+The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models.
+
+![](https://i.postimg.cc/9FdGZ4yY/physical.png)
