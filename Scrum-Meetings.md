@@ -66,3 +66,19 @@ _**Home Page**_
 Was broken down into the following tasks:
 1. Make the User interface of the home page
 2. Create the layout and elements of the home page
+
+## Sprint One Review Meeting
+The user stories committed to the first sprint during the sprint planning meeting, as mentioned above, were as follows:
+1. Decide on a framework
+2. Research backend implementation
+3. Login frontend 
+4. Registration frontend
+5. Home page frontend
+
+The client declared user stories "Decide on a framework" and "Research backend implementation" as complete according to the definition of done as specified by the acceptance criteria, however, regarding the login, registration and home pages, the client requested a change of colour scheme and modifications be made in the design of each page, all other acceptance criteria were passed. The redesigning of these pages were moved back to the product backlog to be committed to future sprints.
+
+## Sprint One Retrospective Meeting
+The team of developers(Team IllegalSkillsException) met to discuss the results and all concerns regarding the developmental process, productivity and team collaboration during the first sprint. All relevant comments, suggestions and concerns discussed during the meeting are summarised below.
+
+### Good job, Team IllegalSkillsException:)
+It is worth mentioning the aspects of our work that we performed well in, these being:
