@@ -1,5 +1,6 @@
 # Wiki Menu
 * [Wiki Home Page][home]
+* [Software Architecture and Design][architecture]
 * [Product Requirements][product requirements]
 * [Proposed Software Development Timeline][proposed software development timeline]
 * [Proposed Software Stack][proposed software stack]
@@ -8,11 +9,12 @@
 * [Sprint 1: Deciding on a Python framework][sprint 1 deciding on a python framework]
 * [Sprint 1: Back-end Research][sprint 1: back-end research]
 * [Sprint 1: Naïve Bayes Research][sprint 1: naive bayes research]
-* [Use-case diagrams][use-case diagrams]
+* [Sprint 1: Use-case diagrams][use-case diagrams]
 
 
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
+[architecture]: https://github.com/SD-Group-11/ml-frontend/wiki/Software-Architecture-and-Design-document
 [product requirements]: https://github.com/SD-Group-11/ml-frontend/wiki/Product-Requirements
 [proposed software development timeline]: https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Development-Timeline
 [proposed software stack]:  https://github.com/SD-Group-11/ml-frontend/wiki/Proposed-Software-Stack
