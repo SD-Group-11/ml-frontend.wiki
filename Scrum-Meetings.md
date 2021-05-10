@@ -80,5 +80,18 @@ The client declared user stories "Decide on a framework" and "Research backend i
 ## Sprint One Retrospective Meeting
 The team of developers(Team IllegalSkillsException) met to discuss the results and all concerns regarding the developmental process, productivity and team collaboration during the first sprint. All relevant comments, suggestions and concerns discussed during the meeting are summarised below.
 
-### Good job, Team IllegalSkillsException:)
+### Good job, Team IllegalSkillsException! :D
 It is worth mentioning the aspects of our work that we performed well in, these being:
+* All team members completed the tasks they were assigned.
+* All team members displayed devotion and commitment to completing their work, some member even having not slept on some nights.
+* Several members collaborated well with pair-coding as well as verbally communicating for several hours at a time while working.
+* Team members get along well together and can work comfortably together.
+
+### Better luck next time ;)
+A few flaws and hindrances to efficiency and productivity included:
+* We waited too long initially in the sprint before making good progress due to external impediments such as other university work.
+* Team members did not always clearly communicate what they would be working on
+
+### Moving forward :)
+* Members proposed that for future sprints we would try communicate more clearly what we plan to work on in order to reduce confusion and reduncencies.
+* Members committed to working promptly on commencement of future sprints.
