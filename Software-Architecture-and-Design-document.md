@@ -20,3 +20,16 @@ Once a user opens the web applications he/she will be moved to the login page, i
 The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models.
 
 ![](https://i.postimg.cc/9FdGZ4yY/physical.png)
+
+# Use Case Diagrams
+## Registration Page
+
+![](https://i.postimg.cc/6Q3jMV0X/register-Use-Case.png)
+
+## Login Page
+
+![](https://i.postimg.cc/y8nphp0j/login-Use-Case.png)
+
+## Home Page
+
+![](https://i.postimg.cc/YCtyWBLj/landing-Use-Case.png)
