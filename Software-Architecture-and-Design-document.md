@@ -11,6 +11,8 @@ The following component diagram is used to show the relationships between the di
 
 ![](https://i.postimg.cc/7PT1Pt6c/component.png)
 
+![Component Diagram is loading...](https://ibb.co/34ZTWd7)
+
 # Process View- Activity diagram
 Once a user opens the web applications he/she will be moved to the login page, if the user enters valid existing user credentials he/she will enter the home page. Otherwise, if the user would like to register to the application, he/she can enter valid registration credentials to create a new account and once the user is created in the database, he/she will be signed in and moved to the home page.
 
