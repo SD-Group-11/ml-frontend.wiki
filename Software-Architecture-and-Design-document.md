@@ -17,9 +17,9 @@ Once a user opens the web applications he/she will be moved to the login page, i
 ![](https://i.postimg.cc/Fzc0Pz8m/activity.png)
 
 # Physical View- Deployment diagram
-The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models.
+The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models. The user application has access to the email client, hosted by Google's SMTP email server.
 
-![](https://i.postimg.cc/9FdGZ4yY/physical.png)
+![](https://i.postimg.cc/63XKYPGm/physical.png)
 
 # Use Case Diagrams
 ## Registration Page
