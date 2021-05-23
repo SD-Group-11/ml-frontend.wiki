@@ -19,7 +19,7 @@ The following component diagram is used to show the relationships between the di
 # Process View- Activity diagram
 Once a user opens the web applications he/she will be moved to the login page, if the user enters valid existing user credentials he/she will enter the home page. Otherwise, if the user would like to register to the application, he/she can enter valid registration credentials to create a new account and once the user is created in the database, he/she will be signed in and moved to the home page.
 
-![](https://i.postimg.cc/Fzc0Pz8m/activity.png)
+![](https://i.postimg.cc/sf6ShqxV/activity.png)
 
 # Physical View- Deployment diagram
 The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models. The user application has access to the email client, hosted by Google's SMTP email server.
