@@ -4,7 +4,7 @@ Following are the high level architectural descriptions including the Logical vi
 # Logical View- State diagram
 As a user opens the application website, he/she will be directed to the login page and will not be signed in. If the user has not previously created an account then he/she may proceed to submit valid registration credentials in order to create  a new account and sign in. If the user already has an existing account, he/she may sign in by entering authenticated login credentials for an existing account. Invalid or unauthenticated credentials will not permit access to any user’s account details until the user has been authenticated.
 
-![](https://i.postimg.cc/PrsW-Cbvq/logical.png)
+![](https://i.postimg.cc/fR46MHxK/state-diagram.png)
 
 # Logical View- Class diagram
 The User class has several attributes used in order to identify the user and has methods used to query the user. Users have associated with them their uploaded data which has methods for querying, setting and splitting the data. The machine learning models use this data in order to train and optimise hyper parameters.
