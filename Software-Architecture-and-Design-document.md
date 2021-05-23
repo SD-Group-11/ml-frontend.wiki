@@ -2,7 +2,7 @@
 Following are the high level architectural descriptions including the Logical view, Development view, Process view, Physical view and Use case diagrams for the user authentication system within the Machine Learning Front-End Framework application, developed by team IllegalSkillsException.
 
 # Logical View- State diagram
-As a user opens the application website, he/she will be directed to the login page and will not be signed in. If the user has not previously created an account then he/she may proceed to submit valid registration credentials in order to create  a new account and sign in. If the user already has an existing account, he/she may sign in by entering authenticated login credentials for an existing account. Invalid or unauthenticated credentials will not permit access to any user’s account details until the user has been authenticated.
+As a user opens the application website, if the user has a valid authentication token then the user will be directed to the home page, otherwise the user will be taken to the login page. If the user has not previously created an account then he/she may proceed to submit valid registration credentials in order to create a new account and sign in. If the user already has an existing account, they may sign in by entering authenticated login credentials for an existing account. Invalid or unauthenticated credentials will not permit access to any user’s account details until the user has been authenticated.
 
 ![](https://i.postimg.cc/fR46MHxK/state-diagram.png)
 
