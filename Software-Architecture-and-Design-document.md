@@ -6,6 +6,10 @@ As a user opens the application website, he/she will be directed to the login pa
 
 ![](https://i.postimg.cc/PrsW-Cbvq/logical.png)
 
+# Logical View- Class diagram
+
+![Class diagram loading...](https://i.postimg.cc/c1Db9zp5/class-diagram.png)
+
 # Development View- Component diagram
 The following component diagram is used to show the relationships between the different components within the system. The User application provides an interface for the client browser, the user application receives user data from the user database and uses the model trainer api for training the user dataset which in turn uses the machine learning models. The user application interacts with the email client responsible for account verifications.
 
