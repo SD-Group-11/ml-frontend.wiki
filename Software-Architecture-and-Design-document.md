@@ -7,6 +7,7 @@ As a user opens the application website, he/she will be directed to the login pa
 ![](https://i.postimg.cc/PrsW-Cbvq/logical.png)
 
 # Logical View- Class diagram
+The User class has several attributes used in order to identify the user and has methods used to query the user. Users have associated with them their uploaded data which has methods for querying, setting and splitting the data. The machine learning models use this data in order to train and optimise hyper parameters.
 
 ![Class diagram loading...](https://i.postimg.cc/c1Db9zp5/class-diagram.png)
 
