@@ -30,6 +30,11 @@ On the registration page the user can enter their details and click the register
 ![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/sequence_daigram.svg)
 
 
+Once a user clicks on a machine learning model they will be redirected to that page. Here they will be allowed to upload data for the model to run on. The data will then be stored in the database. If all goes well the user will be notified that the upload was successful and they meta-data of that data set will be displayed.
+
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/sequence_diagram_for_models.svg)
+
+
 # Physical View- Deployment diagram
 The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models. The user application has access to the email client, hosted by Google's SMTP email server.
 
