@@ -22,7 +22,7 @@ Once a user opens the web applications he/she will be moved to the login page, i
 ![](https://i.postimg.cc/sf6ShqxV/activity.png)
 
 # Process View- Sequence diagram
-[[ml-frontend/Documentation_images/sequence_daigram.svg]]
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/sequence_daigram.svg)
 
 
 # Physical View- Deployment diagram
