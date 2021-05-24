@@ -4,3 +4,7 @@ On the login page the user may enter their details, if these are valid the user 
 
 On the registration page the user can enter their details and click the register button. If anything goes wrong with the registration, for example if the users username has already been taken, then the user will be notified of this. If the registration is successful the user will be redirected to the login page 
 ![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/sequence_daigram.svg)
+
+
+Once a user clicks on a machine learning model they will be redirected to that page. Here they will be allowed to upload data for the model to run on. The data will then be stored in the database. if all goes well the user will be notified that the upload was successful and they meta-data of that data set will be displayed
+![]https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/sequence_diagram_for_models.svg
