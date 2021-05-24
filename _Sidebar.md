@@ -10,7 +10,7 @@
 * [Sprint 1: Deciding on a Python framework][sprint 1 deciding on a python framework]
 * [Sprint 1: Back-end Research][sprint 1: back-end research]
 * [Sprint 1: Naïve Bayes Research][sprint 1: naive bayes research]
-* [Sprint 1: Use-case diagrams][use-case diagrams]
+* [Sprint 2: Use-case diagrams][use-case diagrams]
 * [Sprint 3: Sequence diagram] 
 * [Sprint 3: Activity diagram] 
 * [Sprint 3: Upload file use case diagram] 
