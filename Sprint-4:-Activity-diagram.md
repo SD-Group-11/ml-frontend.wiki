@@ -1,0 +1,1 @@
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/Activity_Diagram_.jpg)
