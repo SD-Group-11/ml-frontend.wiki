@@ -22,8 +22,8 @@ Once a user opens the web applications he/she will be moved to the login page, i
 ![](https://i.postimg.cc/sf6ShqxV/activity.png)
 
 # Process View- Sequence diagram
+[[ml-frontend/Documentation_images/sequence_daigram.svg]]
 
-![](https://i.postimg.cc/8zbY0dCB/sequence-daigram.png)
 
 # Physical View- Deployment diagram
 The web browser on the client account connects to the web server following a Client/Server architecture,  allowing the user access to the stored user data and model trainer to train and save a variety of machine learning models. The user application has access to the email client, hosted by Google's SMTP email server.
