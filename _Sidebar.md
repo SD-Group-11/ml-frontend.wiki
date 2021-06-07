@@ -17,6 +17,8 @@
 * [Sprint 3: State diagram]
 * [Sprint 4: Use cases]
 * [Sprint 4: State diagram]
+* [Sprint 4: Activity diagram]
+* [Sprint 4: Sequence diagram]
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
 [requirements analysis]: https://github.com/SD-Group-11/ml-frontend/wiki/Requirements-Analysis-Document
@@ -36,3 +38,5 @@
 [Sprint 3: Upload file use case diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3:-Use-case-diagram
 [Sprint 4: Use cases]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Use-Case-Diagrams-(download-file,-test,-train)
 [Sprint 4: State diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4---State-diagram
+[Sprint 4: Activity diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Activity-Diagram
+[Sprint 4: Sequence diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4---Sequence-Diagram
