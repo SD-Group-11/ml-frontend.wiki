@@ -31,4 +31,4 @@ File is on user's device
 The system is offline.
 
 ### Use Case Diagram:
-![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/upload_use_diagram.png)
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/DownloadFileDiagram.png)
