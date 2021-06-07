@@ -41,5 +41,5 @@
 [Sprint 4: Activity diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Activity-Diagram
 [Sprint 4: Sequence diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4---Sequence-Diagram
 [Sprint 4: Deployment diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Deployment-Diagram
-[Sprint 4: Class diagram]: 
+[Sprint 4: Class diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Class-diagram
 [Sprint 4: Component diagram]: 
