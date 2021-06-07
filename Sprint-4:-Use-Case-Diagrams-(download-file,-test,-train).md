@@ -1,4 +1,4 @@
-### Use Case Name Upload file
+### Use Case Name - Upload file
 
 
 | Use Case Name | Upload file |
@@ -9,25 +9,25 @@
 ### Preconditions
 
 The user must have access to an internet connection.
-The user must be on one of the two model pages( the decision tree or linear regression) pages.
+The user must be on the correct page.
 
 ### Postconditions
 
-The file will be uploaded onto the platform
-The file details will be displayed on the platform
+The file is downloaded onto the user's device.
 
 ### Brief Description
 
-The user is prompted to upload a file on the model pages. They choose their file, it gets uploaded and then it is on the platform.
+The user can download files from the platform onto their device. They choose the file from all the uploaded files, it gets downloaded and then is on their device.
 
 ### Basic Flow
 
-User selects file from their desktop
-User uploads selected file
-File is on platform and it's details are displayed
-Exceptions:
+User clicks download file
+User selects which file to download from all the files
+File is on user's device
 
-The file has the wrong format.
+
+### Exceptions:
+
 The system is offline.
 
 ### Use Case Diagram:
