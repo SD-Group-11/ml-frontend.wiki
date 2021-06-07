@@ -1,5 +1,5 @@
 ### Use Case Name	Upload file
-|    |   |
+
 | -------------------------- | --------------------------------- |
 |Initiating Actor            |	User                             |
 |Triggering Event            |	User uploads file on a model page|
