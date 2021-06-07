@@ -1,1 +1,1 @@
-![](https://github.com/SD-Group-11/ml-frontend/upload)
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/ClassDiag.png)
