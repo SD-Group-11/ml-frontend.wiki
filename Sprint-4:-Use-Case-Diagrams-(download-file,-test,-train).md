@@ -1,20 +1,26 @@
 ### Use Case Name Upload file
 
-Initiating Actor	User
-Triggering Event	User uploads file on a model page
-Preconditions
+
+| Use Case Name | Upload file |
+| --- | --- |
+| Initiating Actor | User |
+| Triggering Event | User wants to download file from uploaded files |
+
+### Preconditions
 
 The user must have access to an internet connection.
 The user must be on one of the two model pages( the decision tree or linear regression) pages.
-Postconditions
+
+### Postconditions
 
 The file will be uploaded onto the platform
 The file details will be displayed on the platform
-Brief Description
+
+### Brief Description
 
 The user is prompted to upload a file on the model pages. They choose their file, it gets uploaded and then it is on the platform.
 
-Basic Flow
+### Basic Flow
 
 User selects file from their desktop
 User uploads selected file
@@ -23,4 +29,5 @@ Exceptions:
 
 The file has the wrong format.
 The system is offline.
-Use Case Diagram:
+
+### Use Case Diagram:
