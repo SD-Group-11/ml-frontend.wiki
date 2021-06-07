@@ -19,6 +19,10 @@
 * [Sprint 4: State diagram]
 * [Sprint 4: Activity diagram]
 * [Sprint 4: Sequence diagram]
+* [Sprint 4: Component diagram]
+* [Sprint 4: Class diagram]
+* [Sprint 4: Deployment diagram]
+
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
 [requirements analysis]: https://github.com/SD-Group-11/ml-frontend/wiki/Requirements-Analysis-Document
