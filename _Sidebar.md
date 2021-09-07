@@ -23,6 +23,7 @@
 * [Sprint 4: Class diagram]
 * [Sprint 4: Deployment diagram]
 * [Sprint 1 Semester 2: Activity Diagram]
+* [Sprint 1 Semester 2: Sequence Diagram(Test Page)]
 
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
@@ -49,3 +50,4 @@
 [Sprint 4: Class diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Class-diagram
 [Sprint 4: Component diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4:-Component-Diagram-updated
 [Sprint 1 Semester 2: Activity Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1-Semester-2:-Activity-Diagram
+[Sprint 1 Semester 2: Sequence Diagram(Test Page)]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-1-Semester-2:-Sequence-Diagram-(Test-Page)
