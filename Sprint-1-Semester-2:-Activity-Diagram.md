@@ -1,1 +1,3 @@
+In addition to existing activity interactions, if a logged in user wants to make use of the linear regression module, they would have to navigate between the datasets, training, and testing pages of the linear regression module. By interacting with these pages they may perform submit files, view uploaded files, and view resulting data from their uploaded files
+
 ![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/Activity_Diagram1.2.png)
