@@ -1,1 +1,1 @@
-![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/Activity_Diagram%20-%20Sprint%204.jpg)
+![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/S2_Sprint_2_Class_Diagram.png)
