@@ -25,6 +25,10 @@
 * [Sprint 1 Semester 2: Activity Diagram]
 * [Sprint 1 Semester 2: Sequence Diagram(Test Page)]
 * [Sprint 1 Semester 2: Class Diagram]
+* [Sprint 2 Semester 2: Activity Diagram]
+* [Sprint 2 Semester 2: State Diagram]
+* [Sprint 2 Semester 2: Class Diagram]
+* [Sprint 2 Semester 2: Use Case Diagrams]
 
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
