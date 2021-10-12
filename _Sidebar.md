@@ -33,7 +33,8 @@
 * [Sprint 3 Semester 2: Use Case Diagrams]
 * [Sprint 3 Semester 2: Component Diagram]
 * [Sprint 3 Semester 2: Activity Diagram]
-* [Sprint 3 Semester 2: Deployment diagram]
+* [Sprint 3 Semester 2: Deployment Diagram]
+* [Sprint 3 Semester 2: Sequence Diagrams]
 
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
@@ -70,4 +71,5 @@
 [Sprint 3 Semester 2: Use Case Diagrams]: https://github.com/SD-Group-11/ml-frontend/wiki/Sem-2:-Sprint-3-Use-cases
 [Sprint 3 Semester 2: Component Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3-Semester-2:-Component-Diagram
 [Sprint 3 Semester 2: Activity Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3-Semester-2:-Activity-Diagram
-[Sprint 3 Semester 2: Deployment diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3-Semester-2:-Deployment-Diagram
+[Sprint 3 Semester 2: Deployment Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3-Semester-2:-Deployment-Diagram
+[Sprint 3 Semester 2: Sequence Diagrams]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-3-Semester-2:-Sequence-Diagrams
