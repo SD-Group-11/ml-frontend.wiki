@@ -35,6 +35,7 @@
 * [Sprint 3 Semester 2: Activity Diagram]
 * [Sprint 3 Semester 2: Deployment Diagram]
 * [Sprint 3 Semester 2: Sequence Diagrams]
+* [Sprint 4 Semester 2: Activity Diagram]
 
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
