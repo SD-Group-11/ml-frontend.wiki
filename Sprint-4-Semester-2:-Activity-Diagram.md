@@ -1,1 +1,3 @@
+### In this sprint we have added the additional choices of selecting the new tabs of "Compare Selection Models", and "Public Datasets" - both of which reuse similar steps as outlined in previous sprints. We have also added the new choice in the manage datasets to allow a user to select whether or not their dataset is public.
+
 ![](https://github.com/SD-Group-11/ml-frontend/blob/main/Documentation_images/Activity%20Diagram%20-%20Sprint%204%20Sem%202.png)
