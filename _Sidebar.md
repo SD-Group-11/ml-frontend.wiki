@@ -38,6 +38,7 @@
 * [Sprint 4 Semester 2: Activity Diagram]
 * [Sprint 4 Semester 2: State Diagram]
 * [Sprint 4 Semester 2: Class Diagram]
+* [Sprint 4 Semester 2: Deployment Diagram]
 * [Sprint 4 Semester 2: Use Case Diagrams]
 
 [home]: https://github.com/SD-Group-11/ml-frontend/wiki
@@ -79,4 +80,5 @@
 [Sprint 4 Semester 2: Activity Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4-Semester-2:-Activity-Diagram
 [Sprint 4 Semester 2: State Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4-Semester-2:-State-Diagram
 [Sprint 4 Semester 2: Class Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4-Semester-2:-Class-Diagram
+[Sprint 4 Semester 2: Deployment Diagram]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4-Semester-2:-Deployment-Diagram
 [Sprint 4 Semester 2: Use Case Diagrams]: https://github.com/SD-Group-11/ml-frontend/wiki/Sprint-4-Semester-2:-Use-Case-Diagrams
